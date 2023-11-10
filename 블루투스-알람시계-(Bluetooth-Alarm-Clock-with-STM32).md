@@ -1,6 +1,4 @@
-# 블루투스 알람시계 (Bluetooth Alarm Clock with STM32)   
-
-## 개요  
+# 개요  
 
 * MCU: STM32F429ZI
 * 보드: NUCLEO-F429ZI
